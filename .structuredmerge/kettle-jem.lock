@@ -20,6 +20,7 @@ template_state:
     - ".github/workflows/license-eye.yml"
     - ".github/workflows/locked_deps.yml"
     - ".github/workflows/opencollective.yml"
+    - ".github/workflows/platforms.yml"
     - ".github/workflows/ruby-3.1.yml"
     - ".github/workflows/ruby-3.2.yml"
     - ".github/workflows/ruby-3.3.yml"
@@ -39,9 +40,13 @@ template_state:
     - ".structuredmerge/kettle-jem.yml"
     - AGENTS.md
     - Appraisals
+    - CODE_OF_CONDUCT.md
     - CONTRIBUTING.md
+    - FUNDING.md
     - Gemfile
     - README.md
+    - RUBOCOP.md
+    - SECURITY.md
     - activesupport-logger.gemspec
     - bin/kettle-rebase
     - gemfiles/modular/cgi/vHEAD.gemfile
