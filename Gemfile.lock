@@ -297,12 +297,16 @@ GEM
       markdown-merge (= 8.0.0)
       markly (~> 0.9)
       version_gem (~> 1.1, >= 1.1.17)
+    mini_portile2 (2.8.9)
     minitest (5.27.0)
     mister_bin (0.9.0)
       colsole (~> 1.0.0)
       docopt_ng (~> 0.7.1)
       reline (~> 0.6)
     mutex_m (0.3.0)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
     nomono (1.1.23)
@@ -764,9 +768,11 @@ CHECKSUMS
   markdown-merge (8.0.0) sha256=66dbfcc6d95092cef86d57f300a035f48b509e632cdce390e176348f56dc5c71
   markly (0.19.0) sha256=cd2c0e86eaf3660ed2a3a94104877f8bd41adda78e7c295c017d03de0d4044ca
   markly-merge (8.0.0) sha256=babc06d145cf5670aab30398cafde2b4ef0e4767f218d92b4e198babb3ae170c
+  mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
   minitest (5.27.0) sha256=2d3b17f8a36fe7801c1adcffdbc38233b938eb0b4966e97a6739055a45fa77d5
   mister_bin (0.9.0) sha256=624fe401db4faf1978e84c17e0b320827697a13a6cba4fe656001269079be7d3
   mutex_m (0.3.0) sha256=cfcb04ac16b69c4813777022fdceda24e9f798e48092a2b817eb4c0a782b0751
+  nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8
   nokogiri (1.19.7-x86_64-linux-gnu) sha256=25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b
   nomono (1.1.23) sha256=cbaa6e8f182e8e611f281b19da9f5560ce6acc0f8969efd67fbccd8ee75bc13f
   openssl (4.0.2) sha256=1037ad2868ae58df9ad917891c0c0f9815a1172f6846d4bcdd508e4c2ee747c2

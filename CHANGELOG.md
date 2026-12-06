@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [3.0.2] - 2026-12-05
+
+- TAG: [v3.0.2][3.0.2t]
+- COVERAGE: 96.09% -- 123/128 lines in 7 files
+- BRANCH COVERAGE: 86.21% -- 25/29 branches in 7 files
+- 53.57% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 70 project files since the last release:
   - code and tests (3)
   - configuration (2)
@@ -48,17 +65,11 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [3.0.1] - 2026-10-01
 
@@ -271,7 +282,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/activesupport-logger/compare/v3.0.1...HEAD
+[Unreleased]: https://github.com/galtzo-floss/activesupport-logger/compare/v3.0.2...HEAD
+[3.0.2]: https://github.com/galtzo-floss/activesupport-logger/compare/v3.0.1...v3.0.2
+[3.0.2t]: https://github.com/galtzo-floss/activesupport-logger/releases/tag/v3.0.2
 [3.0.1]: https://github.com/galtzo-floss/activesupport-logger/compare/v3.0.0...v3.0.1
 [3.0.1t]: https://github.com/galtzo-floss/activesupport-logger/releases/tag/v3.0.1
 [3.0.0]: https://github.com/galtzo-floss/activesupport-logger/compare/v2.0.4...v3.0.0

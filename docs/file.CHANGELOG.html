@@ -70,7 +70,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/galtzo-floss/activesupport-logger/compare/v3.0.1...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/galtzo-floss/activesupport-logger/compare/v3.0.2...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -83,6 +83,59 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 <h3 id="fixed">Fixed</h3>
 
 <h3 id="security">Security</h3>
+
+<h2 id="302---2026-12-05">
+<a href="https://github.com/galtzo-floss/activesupport-logger/compare/v3.0.1...v3.0.2">3.0.2</a> - 2026-12-05</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/galtzo-floss/activesupport-logger/releases/tag/v3.0.2">v3.0.2</a>
+</li>
+  <li>COVERAGE: 96.09% – 123/128 lines in 7 files</li>
+  <li>BRANCH COVERAGE: 86.21% – 25/29 branches in 7 files</li>
+  <li>53.57% documented</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>[kc] kettle-jem/template: updated 70 project files since the last release:
+    <ul>
+      <li>code and tests (3)</li>
+      <li>configuration (2)</li>
+      <li>dependencies (28)</li>
+      <li>documentation (3)</li>
+      <li>other (11)</li>
+      <li>workflows (23)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261203-002 - Updated <code>CODE_OF_CONDUCT.md</code> and README<br>
+badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.</li>
+  <li>kettle-jem-template-20261203-004 - Development Gemfiles now pass<br>
+<code>relative_paths: true</code> to <code>nomono</code> (<code>&gt;= 1.1.20</code>) so sibling <code>Gemfile.lock</code><br>
+PATH remotes stay relative and checkout-independent.</li>
+  <li>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
+characters by removing duplicate sections, a hardcoded local path, and<br>
+IDE-specific tool names.</li>
+  <li>
+    <p>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
+(with <code>fail-fast: false</code> and <code>Jitujoshi71/soft-fail</code>) so macOS runner starvation does not turn the Current MRI badge red.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261204-001 - Documented the <code>autoload</code> library-loading<br>
+convention and the <code>kettle-jem</code>-managed <code>version.rb</code> <code>require_relative</code> exception in <code>AGENTS.md</code>.</p>
+  </li>
+  <li>kettle-jem-template-20261204-002 - Gated the <code>AGENTS.md</code> <code>autoload</code> loading<br>
+guidance on Ruby <code>&gt;= 3.2</code> (and single-threaded CLIs), recommending eager <code>require_relative</code> (<code>require</code> on <code>&lt; 1.9.2</code>) for multi-threaded <code>&lt; 3.2</code> or TruffleRuby libraries.</li>
+</ul>
+
+<h3 id="removed-1">Removed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261203-005 - Removed retired Tidelift funding links<br>
+and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub Private<br>
+Vulnerability Reporting.</li>
+</ul>
 
 <h2 id="301---2026-10-01">
 <a href="https://github.com/galtzo-floss/activesupport-logger/compare/v3.0.0...v3.0.1">3.0.1</a> - 2026-10-01</h2>
@@ -106,7 +159,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 14 project files:
@@ -154,7 +207,7 @@ before generated docs are refreshed.</li>
 RSpec helpers provided by <code>kettle-test</code>.</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>Drop support for Ruby versions older than 3.1 and use the modern gemspec version-loading pattern.</li>
@@ -211,11 +264,6 @@ before the test suite starts.</li>
 setup-ruby Bundler install path for direct appraisal Gemfiles, avoiding rv<br>
 lockfile parser failures on Git and path dependencies.</li>
   <li>
-    <p>kettle-jem-template-20260729-001 - Generated JRuby 9.4 workflows now use the<br>
-legacy manual bundle install path, avoiding setup-time Bundler full-index<br>
-failures against <code>gem.coop</code>.</p>
-  </li>
-  <li>
     <p>kettle-jem-template-20260802-001 - Devcontainer JSON files now merge as JSONC,<br>
 preserving comments and trailing commas during template updates.</p>
   </li>
@@ -260,13 +308,13 @@ preserving comments and trailing commas during template updates.</p>
   <li>44.83% documented</li>
 </ul>
 
-<h3 id="removed-1">Removed</h3>
+<h3 id="removed-2">Removed</h3>
 
 <ul>
   <li>rdoc as runtime dependency</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>upgrade activesupport-broadcast_logger v2.0.2</li>
@@ -286,7 +334,7 @@ preserving comments and trailing commas during template updates.</p>
   <li>rdoc as development dependency</li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>upgrade activesupport-broadcast_logger v2.0.1</li>
@@ -333,7 +381,7 @@ preserving comments and trailing commas during template updates.</p>
   <li><code>ActiveSupport::IsolatedExecutionState</code></li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>Now loads even in Rails 8
