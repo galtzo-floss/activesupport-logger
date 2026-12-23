@@ -298,18 +298,12 @@ GEM
       markdown-merge (= 8.0.4)
       markly (~> 0.9)
       version_gem (~> 1.1, >= 1.1.17)
-    mini_portile2 (2.8.9)
     minitest (5.27.0)
     mister_bin (0.9.0)
       colsole (~> 1.0.0)
       docopt_ng (~> 0.7.1)
       reline (~> 0.6)
     mutex_m (0.3.0)
-    nokogiri (1.19.7)
-      mini_portile2 (~> 2.8.2)
-      racc (~> 1.4)
-    nokogiri (1.19.7-arm64-darwin)
-      racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
     nomono (1.1.26)
@@ -330,7 +324,6 @@ GEM
       prettyprint
     prettyprint (0.2.1)
     prism (2.3.0)
-    prism (2.3.0-arm64-darwin)
     prism (2.3.0-x86_64-linux-gnu)
     prism-merge (8.0.4)
       ast-merge (= 8.0.4)
@@ -584,8 +577,6 @@ GEM
     tree_sitter_language_pack (2.2.0)
       rb_sys (>= 0.9.130, < 0.10)
       sorbet-runtime (~> 0.6)
-    tree_sitter_language_pack (2.2.0-arm64-darwin)
-      sorbet-runtime (~> 0.6)
     tree_sitter_language_pack (2.2.0-x86_64-linux)
       sorbet-runtime (~> 0.6)
     tsort (0.2.0)
@@ -642,7 +633,6 @@ GEM
     zeitwerk (2.8.3)
 
 PLATFORMS
-  arm64-darwin-25
   x86_64-linux
 
 DEPENDENCIES
@@ -780,12 +770,9 @@ CHECKSUMS
   markdown-merge (8.0.4) sha256=ccd70c0fa4d862650d26d891b5628bedba024377940ce6ba1fabb99bfca42b08
   markly (0.19.0) sha256=cd2c0e86eaf3660ed2a3a94104877f8bd41adda78e7c295c017d03de0d4044ca
   markly-merge (8.0.4) sha256=fa726c76e4b3fb7428537b8cf3469ae4a10ddd8cc53d665598d9781fc4e01961
-  mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
   minitest (5.27.0) sha256=2d3b17f8a36fe7801c1adcffdbc38233b938eb0b4966e97a6739055a45fa77d5
   mister_bin (0.9.0) sha256=624fe401db4faf1978e84c17e0b320827697a13a6cba4fe656001269079be7d3
   mutex_m (0.3.0) sha256=cfcb04ac16b69c4813777022fdceda24e9f798e48092a2b817eb4c0a782b0751
-  nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8
-  nokogiri (1.19.7-arm64-darwin) sha256=f27d7f25f4873fbc3aa35a2cc2fb680c98555fec1925348da439d0869d541142
   nokogiri (1.19.7-x86_64-linux-gnu) sha256=25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b
   nomono (1.1.26) sha256=72c4770ed0bae7607084473c1605491c71d2222af8d3af7bfbf27729d71a010e
   openssl (4.1.0) sha256=b5e2d34361ff57a5d8d66ca998da106c07810af57c95b840a470edd65bf2f207
@@ -798,7 +785,6 @@ CHECKSUMS
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
   prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
   prism (2.3.0) sha256=1a12f07cfc8627ae13036759d3b02347752badaadd596a2e98b88d12f38d3ad3
-  prism (2.3.0-arm64-darwin) sha256=eb3e9d3553ab777df9551da6f98490b5235f3823ad42dc8704a58c007bd32c04
   prism (2.3.0-x86_64-linux-gnu) sha256=c8773b11d91c60c8dd93d5933fe964cea754b0450dfa968456fa559bb8653839
   prism-merge (8.0.4) sha256=86c82c51130032f33b27f01286c46f0c8fc0466c3d0023757393f7cbf88bd292
   psych (5.5.4) sha256=9f7100b448b06a7950bc71b73af5ebf0ba46554822b13402fa9bdebe9c5b0c95
@@ -881,7 +867,6 @@ CHECKSUMS
   toml-rb (4.2.2) sha256=b41cf36117bafab84c72017697ab49fe49a065e2bcfa6dffb704389fb7b0a60a
   tree_haver (8.0.4) sha256=4c231f7e26b64c948eabaf201798340d03b54b2b07e5585be95b3fb360066987
   tree_sitter_language_pack (2.2.0) sha256=909e67170d5cdcbd29dd5358b129e50a03dad654a2465c7030bfe94893a58963
-  tree_sitter_language_pack (2.2.0-arm64-darwin) sha256=3685e7f8cc774b5cfcdc6338200f9aedb6a54bf88f063a79aa61d9db6a80bfb2
   tree_sitter_language_pack (2.2.0-x86_64-linux) sha256=8cd554222a68ba9fe7085732249e43aee0f1aa95ba6a38cbf79c47578c85fc45
   tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
   tty-cursor (0.7.1) sha256=79534185e6a777888d88628b14b6a1fdf5154a603f285f80b1753e1908e0bf48
