@@ -1,19 +1,5 @@
-module Activesupport
-  module Logger
-    VERSION: String
-    module Version
-      VERSION: String
-    end
-    # See the writing guide of rbs: https://github.com/ruby/rbs#guides
-  end
-end
-
 module ActiveSupport
-  module Version
-    VERSION: String
-  end
-  VERSION: String
-  class Logger < ::Logger
+  class Logger
     module Version
       VERSION: String
     end
